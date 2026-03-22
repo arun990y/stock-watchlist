@@ -1,0 +1,95 @@
+{
+  "status": "success",
+  "data": [
+    {
+      "id": "1",
+      "watchlistId": "1",
+      "title": "RELIANCE SEP 1370 PE",
+      "subtitle": "NSE | Monthly",
+      "price": 19.2,
+      "changedPrice": 1.0,
+      "changePercent": 5.4
+    },
+    {
+      "id": "2",
+      "watchlistId": "1",
+      "title": "HDFCBANK",
+      "subtitle": "NSE | EQ",
+      "price": 966.85,
+      "changedPrice": 0.85,
+      "changePercent": 0.09
+    },
+    {
+      "id": "3",
+      "watchlistId": "1",
+      "title": "ASIANPAINT",
+      "subtitle": "NSE | EQ",
+      "price": 2537.4,
+      "changedPrice": 6.6,
+      "changePercent": 0.26
+    },
+    {
+      "id": "4",
+      "watchlistId": "1",
+      "title": "RELIANCE SEP 1880 CE",
+      "subtitle": "NSE | Monthly",
+      "price": 0.0,
+      "changedPrice": 0.0,
+      "changePercent": 0.0
+    },
+    {
+      "id": "5",
+      "watchlistId": "1",
+      "title": "RELIANCE",
+      "subtitle": "NSE | EQ",
+      "price": 1374.0,
+      "changedPrice": -4.5,
+      "changePercent": -0.33
+    },
+    {
+      "id": "6",
+      "watchlistId": "1",
+      "title": "NIFTY IT",
+      "subtitle": "IDX | ",
+      "price": 35181.55,
+      "changedPrice": 871.11,
+      "changePercent": 2.54
+    },
+    {
+      "id": "7",
+      "watchlistId": "1",
+      "title": "MRF",
+      "subtitle": "NSE | EQ",
+      "price": 147625.0,
+      "changedPrice": 550.0,
+      "changePercent": 0.37
+    },
+    {
+      "id": "8",
+      "watchlistId": "1",
+      "title": "ABC",
+      "subtitle": "BSE | EQ",
+      "price": 147439.45,
+      "changedPrice": 463.8,
+      "changePercent": 0.32
+    },
+    {
+      "id": "9",
+      "watchlistId": "1",
+      "title": "XYZ",
+      "subtitle": "BSE | EQ",
+      "price": 147439.45,
+      "changedPrice": 463.8,
+      "changePercent": 0.32
+    },
+    {
+      "id": "10",
+      "watchlistId": "1",
+      "title": "PQR",
+      "subtitle": "BSE | EQ",
+      "price": 147439.45,
+      "changedPrice": 463.8,
+      "changePercent": 0.32
+    }
+  ]
+}
